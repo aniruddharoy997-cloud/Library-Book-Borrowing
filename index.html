@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Book Borrowing</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <h1>Central Library Book Borrowing</h1>
+
+    <label>Student Name:</label>
+    <input type="text" id="studentName" placeholder="Enter your name">
+
+    <br><br>
+
+    <label>Book Title:</label>
+    <input type="text" id="book" placeholder="Enter book title">
+
+    <button onclick="addBook()">Add Book</button>
+
+    <h3>Selected Books:</h3>
+    <ul id="bookList"></ul>
+
+    <button onclick="confirmBorrow()">Confirm Borrowing</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
